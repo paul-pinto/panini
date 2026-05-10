@@ -1035,6 +1035,7 @@ def make_csv_download(df: pd.DataFrame) -> bytes:
 
 st.title("⚽ PaniniLab Bolivia 2026 by Paul Pinto")
 st.caption("Simulador Monte Carlo para estrategias de compra, intercambio y venta de repetidas")
+st.caption("Artículo académico asociado: https://www.paulpinto.com.bo/paper-panini/")
 render_public_tutorial()
 
 with st.sidebar:
